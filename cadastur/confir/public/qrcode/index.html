@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Comprovante de Inscrição CNPJ - R & C Construtora</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    background: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+  }
+  .certificado {
+    width: 1000px;
+    background: #ffffff;
+    border-radius: 4px;
+    box-shadow: 0 4px 20px rgba(0,0,0,.25);
+    overflow: hidden;
+  }
+  /* ===== Cabeçalho azul ===== */
+  .header {
+    background: linear-gradient(135deg, #0a4db8 0%, #1f6ddc 55%, #3b83ef 100%);
+    color: #ffffff;
+    padding: 28px 32px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+  }
+  .header .logo {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.15;
+  }
+  .header .logo .titulo {
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 1px;
+  }
+  .header .logo .subtitulo {
+    font-size: 12px;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    opacity: .9;
+  }
+  .header .separador {
+    width: 2px;
+    height: 48px;
+    background: rgba(255,255,255,.6);
+  }
+  .header .info-icon {
+    width: 30px;
+    height: 30px;
+    border: 2.5px solid #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: 700;
+  }
+  /* ===== Faixa título ===== */
+  .faixa {
+    background: #1b74e4;
+    color: #ffffff;
+    padding: 22px 32px;
+    font-size: 26px;
+    font-weight: 600;
+  }
+  /* ===== Caixa de dados ===== */
+  .dados {
+    margin: 18px 14px 0 14px;
+    background: #e3f0fd;
+    padding: 18px 22px;
+  }
+  .dados .linha {
+    font-size: 15.5px;
+    color: #1a1a1a;
+    margin-bottom: 10px;
+    font-weight: 600;
+  }
+  .dados .linha span.rotulo {
+    font-weight: 700;
+  }
+  /* ===== Caixa categoria / validade ===== */
+  .categoria {
+    margin: 14px;
+    background: #f6f8fb;
+    border: 1px solid #d7dee9;
+    padding: 18px 22px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+  }
+  .categoria .icone {
+    width: 64px;
+    height: 64px;
+    background: linear-gradient(135deg, #2b8ce0, #1b74e4);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .categoria .icone svg { width: 40px; height: 40px; }
+  .categoria .texto .tipo {
+    font-size: 17px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .8px;
+    color: #1a1a1a;
+  }
+  .categoria .texto .detalhe {
+    font-size: 15px;
+    color: #333;
+    margin-top: 4px;
+  }
+  .categoria .texto .detalhe b { font-weight: 700; }
+  /* ===== Rodapé ===== */
+  .rodape {
+    margin: 14px;
+    background: #e3f0fd;
+    padding: 16px 22px;
+    font-size: 15px;
+    color: #1a1a1a;
+  }
+  .rodape a {
+    color: #0a4db8;
+    font-weight: 600;
+    text-decoration: underline;
+  }
+  .rodape .doc {
+    font-size: 12.5px;
+    color: #4a5568;
+    margin-top: 8px;
+  }
+  .pagina-branca { height: 130px; }
+</style>
+</head>
+<body>
+
+<div class="certificado">
+
+  <!-- Cabeçalho -->
+  <div class="header">
+    <div class="logo">
+      <div class="titulo">CADASTUR</div>
+      <div class="subtitulo">Ministério do Turismo</div>
+    </div>
+    <div class="separador"></div>
+    <div class="info-icon">i</div>
+  </div>
+
+  <!-- Faixa -->
+  <div class="faixa">Certificado</div>
+
+  <!-- Dados -->
+  <div class="dados">
+    <div class="linha"><span class="rotulo">Número de Cadastro:</span> 17.062.785/0001-20</div>
+    <div class="linha"><span class="rotulo">Nome Empresarial:</span> R &amp; C CONSTRUTORA E EMPREENDIMENTOS LTDA</div>
+    <div class="linha"><span class="rotulo">Nome de Fantasia:</span> LITORAL CONSTRUTORA</div>
+    <div class="linha"><span class="rotulo">Município:</span> FORTALEZA/CE</div>
+  </div>
+
+  <!-- Categoria / Validade -->
+  <div class="categoria">
+    <div class="icone">
+      <img src="data:image/png;base64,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" alt="Logo Cadastur" style="width:64px;height:64px;object-fit:cover;border-radius:10px;display:block;">
+    </div>
+    <div class="texto">
+      <div class="tipo">Agência de Turismo</div>
+      <div class="detalhe"><b>Validade:</b> 16/06/2026 a 16/06/2028</div>
+    </div>
+  </div>
+
+  <!-- Rodapé -->
+  <div class="rodape">
+    Em caso de denúncia acesse o link <a href="#">e-ouv</a>
+    <div class="doc">Aprovado pela Instrução Normativa RFB nº 2.119, de 06 de dezembro de 2022.</div>
+  </div>
+
+  <div class="pagina-branca"></div>
+
+</div>
+
+</body>
+</html>
